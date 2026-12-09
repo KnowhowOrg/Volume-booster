@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Knowhow Volume Booster</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="blobs"><span></span><span></span><span></span></div>
+
+  <main class="card">
+    <header>
+      <div class="logo">
+        <span class="pulse p1"></span>
+        <span class="pulse p2"></span>
+        <span class="note">♪</span>
+      </div>
+      <div>
+        <h1>Volume Booster</h1>
+        <p class="tag">by Knowhow</p>
+      </div>
+      <label class="switch" title="On / off">
+        <input type="checkbox" id="enabled" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="dial" id="dial">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#34e0c2"/>
+            <stop offset="0.5" stop-color="#7c5cff"/>
+            <stop offset="1" stop-color="#ff5ca8"/>
+          </linearGradient>
+        </defs>
+        <circle class="track" cx="60" cy="60" r="54"/>
+        <circle class="progress" id="ring" cx="60" cy="60" r="54"/>
+      </svg>
+      <div class="readout"><span id="pct">100</span><small>%</small></div>
+    </section>
+
+    <div class="meter" id="meter"></div>
+
+    <input type="range" id="level" min="0" max="600" step="5" value="100" aria-label="Volume percent">
+    <div class="scale"><span>0</span><span>200</span><span>400</span><span>600</span></div>
+
+    <div class="chips">
+      <button data-v="100">100</button>
+      <button data-v="200">200</button>
+      <button data-v="300">300</button>
+      <button data-v="450">450</button>
+      <button data-v="600">600</button>
+    </div>
+
+    <p class="hint" id="warn">Above 300% the limiter keeps things clean.</p>
+
+    <footer>
+      <a href="https://kn0whow.netlify.app/" target="_blank" rel="noopener">kn0whow.netlify.app</a>
+      <span>·</span>
+      <a href="https://github.com/KnowhowOrg" target="_blank" rel="noopener">GitHub</a>
+      <span>·</span>
+      <a href="https://g.dev/knowhow" target="_blank" rel="noopener">g.dev/knowhow</a>
+    </footer>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
