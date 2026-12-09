@@ -92,7 +92,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [CHANGELOG.md](CHANGELOG.md).
 ## 📄 License
 
 <p>
-  <img src="assets/license-badge.svg" alt="MIT License badge"/>
+  <img src="volume-booster/assets/license-badge.svg" alt="MIT License badge"/>
 </p>
 
 Released under the [MIT License](LICENSE).
