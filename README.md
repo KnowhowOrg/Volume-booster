@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Knowhow Volume Booster banner"/>
+  <img src="volume-booster/assets/banner.svg" width="100%" alt="Knowhow Volume Booster banner"/>
 </p>
 
 <p align="center">
